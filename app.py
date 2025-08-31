@@ -18,16 +18,16 @@ from distilbert_model import DistilBertBiasValidator
 from resume_ranker import rank_resumes_to_jd
 from screening_bot import ScreeningBot
 import os
-from chat_adapter import OpenAIAdapter, AnthropicAdapter
+# from chat_adapter import OpenAIAdapter, AnthropicAdapter
 from screening_bot import detect_profanity, make_ics  # reuse your helpers
-from jd_profiler import build_jd_profile, jd_top_skills  # you already have these
+# from jd_profiler import build_jd_profile # you already have these
 
 
-USE="openai"  # or "anthropic"
-if USE=="openai":
-    chat = OpenAIAdapter(model="gpt-4o-mini", api_key=os.getenv("OPENAI_API_KEY"))
-else:
-    chat = AnthropicAdapter(model="claude-3-5-sonnet-20240620", api_key=os.getenv("ANTHROPIC_API_KEY"))
+# USE="openai"  # or "anthropic"
+# if USE=="openai":
+#     chat = OpenAIAdapter(model="gpt-4o-mini", api_key=os.getenv("OPENAI_API_KEY"))
+# else:
+#     chat = AnthropicAdapter(model="claude-3-5-sonnet-20240620", api_key=os.getenv("ANTHROPIC_API_KEY"))
 
 # Intelligent JD-driven ranking (skills/exp/GitHub + TF-IDF similarity)
 _intelligent_ok = True
