@@ -1,0 +1,11 @@
+questions:
+  - q: "Describe an API you built and how you handled errors."
+    keywords: ["endpoint", "status code", "auth", "pagination"]
+  - q: "How do you debug a production issue quickly?"
+    keywords: ["logs", "reproduce", "hypothesis", "binary search"]
+  - q: "Explain INNER JOIN vs LEFT JOIN."
+    keywords: ["inner join", "left join", "group by", "index"]
+  - q: "How do you write reliable unit tests?"
+    keywords: ["unit test", "mock", "assert", "coverage"]
+  - q: "What’s your basic Docker workflow for a web app?"
+    keywords: ["docker", "compose", "env", "CI"]

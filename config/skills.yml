@@ -1,0 +1,28 @@
+skills:
+  python:
+    synonyms: ["python3", "py", "pandas", "numpy", "scikit-learn", "sklearn", "fastapi", "flask"]
+    weight: 1.0
+  javascript:
+    synonyms: ["js", "node", "node.js", "nodejs", "typescript", "ts"]
+    weight: 0.9
+  react:
+    synonyms: ["react.js", "reactjs", "next.js", "nextjs"]
+    weight: 0.8
+  aws:
+    synonyms: ["amazon web services", "lambda", "s3", "ec2", "cloudwatch", "cloudformation", "terraform"]
+    weight: 1.0
+  kubernetes:
+    synonyms: ["k8s", "kube", "aks", "eks", "gke", "helm"]
+    weight: 0.9
+  sql:
+    synonyms: ["postgres", "mysql", "sqlite", "tsql", "mssql"]
+    weight: 0.8
+  nlp:
+    synonyms: ["natural language processing", "bert", "transformers", "hugging face", "tokenization"]
+    weight: 1.0
+  ml:
+    synonyms: ["machine learning", "xgboost", "lightgbm", "catboost", "model training"]
+    weight: 1.0
+  devops:
+    synonyms: ["ci/cd", "cicd", "github actions", "gitlab ci", "jenkins", "argo", "spinnaker"]
+    weight: 0.8

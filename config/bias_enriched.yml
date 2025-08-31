@@ -1,0 +1,71 @@
+flags:
+  - category: gender
+    patterns:
+      - "\\b(his|her)\\s+(responsibilities|duties|tasks)\\b"
+      - "\\bman\\s*power\\b"
+      - "\\bbro(?:-)?grammer\\b"
+      - "\\bstrong\\s+male\\s+candidate\\b"
+      - "\\bprefer\\s+(male|female)\\b"
+    fuzzy_terms: ["rockstar", "ninja", "guru", "superstar", "hero"]
+    cutoff: 90
+
+  - category: age
+    patterns:
+      - "\\byoung\\b"
+      - "\\bdigital\\s+native\\b"
+      - "\\bover\\s*30\\b"
+      - "\\bund(er)?\\s*35\\b"
+      - "\\bjunior\\s+age\\b"
+    fuzzy_terms: ["energetic", "fresh graduate", "vibrant"]
+    cutoff: 90
+
+  - category: disability
+    patterns:
+      - "\\bable[- ]bodied\\b"
+      - "\\bfit\\s+and\\s+healthy\\b"
+      - "\\bnormal\\s+person\\b"
+      - "\\bwithout\\s+disabilities\\b"
+    fuzzy_terms: ["healthy only"]
+    cutoff: 90
+
+  - category: nationality_language
+    patterns:
+      - "\\bnative\\s+English\\s+speaker\\b"
+      - "\\bmother\\s*tongue\\s*English\\b"
+      - "\\bmust\\s+be\\s+local\\b"
+      - "\\bWestern\\s+accent\\b"
+    fuzzy_terms: ["fluent only", "perfect English"]
+    cutoff: 90
+
+  - category: hype
+    patterns:
+      - "\\bwork\\s*insane\\s*hours\\b"
+      - "\\b10x\\s+developer\\b"
+      - "\\bdie[- ]hard\\b"
+      - "\\bunlimited\\s+dedication\\b"
+    fuzzy_terms: ["rockstar", "ninja", "guru", "superstar", "workaholic"]
+    cutoff: 90
+
+  - category: family_status
+    patterns:
+      - "\\b(single|unmarried)\\s+preferred\\b"
+      - "\\bmarried\\s+women\\s+not\\s+encouraged\\b"
+    fuzzy_terms: ["no family obligations"]
+    cutoff: 90
+
+  - category: cultural_fit
+    patterns:
+      - "\\bcultural\\s+fit\\b"
+      - "\\bnot\\s+a\\s+fit\\s+for\\s+our\\s+culture\\b"
+      - "\\bwork\\s+hard,\\s+play\\s+hard\\b"
+    fuzzy_terms: ["culture fit", "party hard"]
+    cutoff: 90
+
+allowlist_contexts:
+  - Responsibilities
+  - Requirements
+  - Qualifications
+  - About the role
+  - Overview
+  - Job Summary
+  - Company Profile

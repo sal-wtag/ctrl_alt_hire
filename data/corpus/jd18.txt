@@ -1,0 +1,3 @@
+Role: QA Engineer.
+Focus on automation, CI/CD pipelines, and test coverage.
+Encouraging environment for career growth.

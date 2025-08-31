@@ -1,0 +1,3 @@
+Responsibilities: Develop data pipelines.
+We value inclusive and diverse teams.
+Candidates should have experience with ETL and SQL.

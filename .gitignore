@@ -1,0 +1,71 @@
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+*.log
+
+# --------------------
+# Virtual environment
+# --------------------
+.venv/
+.venv*/
+env/
+venv/
+ENV/
+*.env
+*.venv
+
+# --------------------
+# OS / Editor cruft
+# --------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --------------------
+# Python packaging
+# --------------------
+build/
+dist/
+*.spec
+
+# --------------------
+# Streamlit
+# --------------------
+.streamlit/
+
+# --------------------
+# Jupyter (if you ever use notebooks here)
+# --------------------
+.ipynb_checkpoints/
+
+# --------------------
+# Cache / temp
+# --------------------
+*.tmp
+*.temp
+*.bak
+*.gz
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# --------------------
+# Project-specific
+# --------------------
+# Sample data and user uploads can stay out of git if they grow
+samples/*.txt
+
+bias-distilbert/

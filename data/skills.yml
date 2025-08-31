@@ -1,0 +1,15 @@
+weights:
+  python: 3
+  django: 2
+  ruby: 3
+  "ruby on rails": 3
+  javascript: 2
+  react: 2
+  node: 2
+  sql: 2
+  postgresql: 2
+  docker: 2
+  kubernetes: 1
+  git: 1
+  "unit testing": 1
+  "rest api": 2

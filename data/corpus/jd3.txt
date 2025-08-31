@@ -1,0 +1,4 @@
+Qualifications:
+- Experience with Python and SQL
+- Knowledge of cloud infrastructure
+- Ability to work in a team environment

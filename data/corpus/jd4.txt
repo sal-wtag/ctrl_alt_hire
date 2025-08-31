@@ -1,0 +1,4 @@
+Requirements:
+- 5+ years in frontend development
+- Experience with React and TypeScript
+- Comfortable with agile workflows.
